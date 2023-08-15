@@ -7,3 +7,7 @@ Display equation:  $$f(x) = \frac{1}{\sigma \sqrt(2 \pi)} e^{-0.5 (\frac{x-\mu}{
  The mean of each distribution is to the location at which they are aiming to pitch the ball. The standard deviation of the distribution is determined by the accuracy attribute. 
 
 ## Example 
+
+## How it relates to real players
+
+Glenn McGrath and Scott Boland would be considered players which higher accuracy. Whereas a player like Mitchell Starc or Mitchell Johnson may have lower accuracy. 
