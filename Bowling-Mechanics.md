@@ -1,4 +1,5 @@
-The starting point for bowling mechanics is taken from [Hitting Against the Spin] [1]
+The starting point for bowling mechanics is taken from page 99 of Hitting Against the Spin [[1]](#1)
 
-
-* [1] Leamon N. and Jones B.,  2021, _Hitting against the Spin_ , Constable, London
+## References
+<a id="1">[1]</a> 
+Leamon N. and Jones B.,  2021, _Hitting against the Spin_ , Constable, London
