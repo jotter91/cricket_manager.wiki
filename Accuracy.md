@@ -10,4 +10,4 @@ Display equation:  $$f(x) = \frac{1}{\sigma \sqrt(2 \pi)} e^{-0.5 (\frac{x-\mu}{
 
 ## How it relates to real players
 
-Glenn McGrath and Scott Boland would be considered players which higher accuracy. Whereas a player like Mitchell Starc or Mitchell Johnson may have lower accuracy. 
+Glenn McGrath and Scott Boland would be considered players which higher accuracy. Whereas a player like Mitchell Starc or Mitchell Johnson may have lower accuracy. One could argue to bowlers with low economy rates could be classified as more accurate. The examples above are anecdotal rather than being based on any statistics.
