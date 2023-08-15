@@ -1,0 +1,1 @@
+A bowler's Accuracy determines how likely they are to pitch the ball in a given spot. 
