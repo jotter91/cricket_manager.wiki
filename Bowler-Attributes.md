@@ -2,7 +2,7 @@ These attributes define how bowlers will perform.
 
 # General 
 
-Accuracy 
+[Accuracy](https://github.com/jotter91/cricket_manager/wiki/Accuracy)
 
 ## Seam Bowling Attributes
 
